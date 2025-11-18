@@ -1,0 +1,16 @@
+{
+  "name": "simulador_apostas",
+  "version": "1.0.0",
+  "description": "Simulador educacional de apostas esportivas",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {}
+}
